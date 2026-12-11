@@ -1,0 +1,11 @@
+# Build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+# Local application data
+*.db
+*.db-shm
+*.db-wal
