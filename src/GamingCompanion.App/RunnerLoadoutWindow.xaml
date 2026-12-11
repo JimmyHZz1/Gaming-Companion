@@ -1,0 +1,81 @@
+<Window x:Class="GamingCompanion.App.RunnerLoadoutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Runner Loadouts — Marathon" Height="760" Width="1120"
+        MinHeight="650" MinWidth="940" WindowStartupLocation="CenterOwner"
+        Background="#111722" Foreground="#F1F4F8">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <DockPanel Grid.Row="0" Margin="0,0,0,20">
+            <StackPanel>
+                <TextBlock Text="MARATHON / PERSONAL CONFIGURATIONS" Foreground="#B6D86A" FontSize="11" FontWeight="Bold"/>
+                <TextBlock Text="Runner loadouts" FontSize="28" FontWeight="Bold" Margin="0,5,0,0"/>
+                <TextBlock Text="Save different setups for different contracts, maps and play styles." Foreground="#9AA7B8" Margin="0,4,0,0"/>
+            </StackPanel>
+            <Button DockPanel.Dock="Right" Content="+ New loadout" Click="New_Click" Padding="16,9" VerticalAlignment="Center"/>
+        </DockPanel>
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="270"/>
+                <ColumnDefinition Width="18"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" Background="#1B2431" CornerRadius="9" Padding="14">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Text="SAVED LOADOUTS" FontSize="11" FontWeight="Bold" Foreground="#9AA7B8" Margin="2,2,0,12"/>
+                    <ListBox x:Name="LoadoutList" SelectionChanged="LoadoutList_SelectionChanged"
+                             Background="Transparent" BorderThickness="0" Foreground="#F1F4F8"
+                             DisplayMemberPath="Name" />
+                </DockPanel>
+            </Border>
+            <Border Grid.Column="2" Background="#1B2431" CornerRadius="9" Padding="22">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <TextBlock Text="CONFIGURATION DETAILS" Foreground="#B6D86A" FontSize="11" FontWeight="Bold" Margin="0,0,0,14"/>
+                        <TextBlock Text="Loadout name" Foreground="#9AA7B8" FontSize="11"/>
+                        <TextBox x:Name="NameBox" Margin="0,5,0,14" Padding="9" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="14"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                            <StackPanel Grid.Column="0">
+                                <TextBlock Text="Runner shell" Foreground="#9AA7B8" FontSize="11"/>
+                                <TextBox x:Name="ShellBox" Margin="0,5,0,14" Padding="9" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="2">
+                                <TextBlock Text="Play style / role" Foreground="#9AA7B8" FontSize="11"/>
+                                <TextBox x:Name="RoleBox" Margin="0,5,0,14" Padding="9" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                            </StackPanel>
+                        </Grid>
+                        <TextBlock Text="Primary weapon" Foreground="#9AA7B8" FontSize="11"/>
+                        <TextBox x:Name="PrimaryBox" Margin="0,5,0,14" Padding="9" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                        <TextBlock Text="Secondary weapon" Foreground="#9AA7B8" FontSize="11"/>
+                        <TextBox x:Name="SecondaryBox" Margin="0,5,0,14" Padding="9" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="14"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                            <StackPanel Grid.Column="0">
+                                <TextBlock Text="Implants / upgrades" Foreground="#9AA7B8" FontSize="11"/>
+                                <TextBox x:Name="ImplantsBox" Height="92" Margin="0,5,0,14" Padding="9" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="2">
+                                <TextBlock Text="Equipment / consumables" Foreground="#9AA7B8" FontSize="11"/>
+                                <TextBox x:Name="EquipmentBox" Height="92" Margin="0,5,0,14" Padding="9" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                            </StackPanel>
+                        </Grid>
+                        <TextBlock Text="Notes / intended use" Foreground="#9AA7B8" FontSize="11"/>
+                        <TextBox x:Name="NotesBox" Height="100" Margin="0,5,0,14" Padding="9" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Background="#101722" Foreground="#F1F4F8" BorderBrush="#354154"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </Grid>
+        <DockPanel Grid.Row="2" Margin="0,16,0,0">
+            <TextBlock x:Name="StatusText" Text="Saved locally on this PC." Foreground="#9AA7B8" VerticalAlignment="Center"/>
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button Content="Delete" Click="Delete_Click" Margin="0,0,10,0" Padding="15,8"/>
+                <Button Content="Save loadout" Click="Save_Click" Padding="18,8" Background="#B6D86A" Foreground="#111722" FontWeight="Bold"/>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Window>
