@@ -44,7 +44,7 @@
                         <TextBlock Text="RUNNER PREPARATION" FontSize="11" Foreground="{StaticResource AccentBrush}" FontWeight="Bold"/>
                         <TextBlock Text="Build your next run." FontSize="26" FontWeight="Bold" Margin="0,8,0,5"/>
                         <TextBlock Text="Keep your preferred shell, weapons, implants and equipment organised in one place." Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" FontSize="14"/>
-                        <Button Content="Open loadout manager  →" HorizontalAlignment="Left" Margin="0,18,0,0" Click="Feature_Click" Tag="Loadout manager"/>
+                        <Button Content="Open loadout manager  →" HorizontalAlignment="Left" Margin="0,18,0,0" Click="RunnerLoadout_Click"/>
                     </StackPanel>
                 </Border>
                 <Grid>
