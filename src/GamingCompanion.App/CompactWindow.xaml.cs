@@ -13,7 +13,7 @@ public partial class CompactWindow : Window
 
     private void Planned_Click(object sender, RoutedEventArgs e)
     {
-        MessageBox.Show("This tool is part of the upcoming Marathon module.", "Gaming Companion",
+        System.Windows.MessageBox.Show("This tool is part of the upcoming Marathon module.", "Gaming Companion",
             MessageBoxButton.OK, MessageBoxImage.Information);
     }
 }
