@@ -18,3 +18,15 @@ jobs:
           dotnet-version: 8.0.x
       - name: Build WPF application
         run: dotnet build src/GamingCompanion.sln --configuration Release
+      - name: Publish self-contained Windows app
+        run: dotnet publish src/GamingCompanion.App/GamingCompanion.App.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o ./publish
+      - name: Package Windows download
+        shell: pwsh
+        run: Compress-Archive -Path ./publish/* -DestinationPath ./GamingCompanion-Windows-x64.zip -Force
+      - name: Upload Windows package
+        uses: actions/upload-artifact@v4
+        with:
+          name: GamingCompanion-Windows-x64
+          path: ./GamingCompanion-Windows-x64.zip
+          if-no-files-found: error
+          retention-days: 30
