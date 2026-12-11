@@ -28,11 +28,19 @@ dotnet run --project src/GamingCompanion.App
 ## v0.1 scope
 - [x] Standalone Windows desktop shell
 - [x] Marathon-first dashboard concept
-- [ ] Runner build/loadout manager
+- [x] Runner build/loadout manager
 - [ ] Contract and progression tracker
 - [ ] Map and loot reference library
-- [ ] Local save/load
+- [x] Local save/load
 - [ ] Safe game-process detection
 - [ ] Compact and expanded layouts
 
 Live game-state extraction and unsupported in-game overlays are explicitly out of scope until a safe, permitted source is confirmed.
+
+## Runner loadout manager
+
+Open **Open loadout manager** from the Marathon dashboard to create, edit, save and delete Runner configurations. Each loadout includes a name, shell, play style/role, primary and secondary weapons, implants/upgrades, equipment/consumables, and notes. Data is stored locally at:
+
+`%LocalAppData%\\GamingCompanion\\Marathon\\runner-loadouts.json`
+
+Loadouts are personal notes and are not automatically read from or written into the game.
