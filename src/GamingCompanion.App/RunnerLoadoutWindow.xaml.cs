@@ -29,6 +29,7 @@ public partial class RunnerLoadoutWindow : Window
     public RunnerLoadoutWindow()
     {
         InitializeComponent();
+        WindowPlacement.Track(this, "loadouts");
         LoadoutList.ItemsSource = _loadouts;
         LoadFromDisk();
         if (_loadouts.Count > 0)
