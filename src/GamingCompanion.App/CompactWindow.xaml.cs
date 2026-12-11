@@ -1,0 +1,18 @@
+using System.Windows;
+
+namespace GamingCompanion.App;
+
+public partial class CompactWindow : Window
+{
+    public CompactWindow(string notes)
+    {
+        InitializeComponent();
+        NotesPreview.Text = string.IsNullOrWhiteSpace(notes) ? "No session notes yet." : notes;
+    }
+
+    private void Planned_Click(object sender, RoutedEventArgs e)
+    {
+        MessageBox.Show("This tool is part of the upcoming Marathon module.", "Gaming Companion",
+            MessageBoxButton.OK, MessageBoxImage.Information);
+    }
+}
