@@ -1,0 +1,21 @@
+<Window x:Class="GamingCompanion.App.CompactWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Marathon Companion" Height="430" Width="360" MinHeight="360" MinWidth="300"
+        WindowStartupLocation="CenterOwner" Background="{StaticResource PageBrush}" Foreground="{StaticResource MainTextBrush}">
+    <StackPanel Margin="18">
+        <TextBlock Text="MARATHON / QUICK COMPANION" Foreground="{StaticResource AccentBrush}" FontSize="10" FontWeight="Bold"/>
+        <TextBlock Text="RUNNER FIELD NOTES" FontSize="22" FontWeight="ExtraBold" Margin="0,8,0,14"/>
+        <Border Background="{StaticResource PanelBrush}" CornerRadius="8" Padding="14">
+            <StackPanel>
+                <TextBlock Text="SESSION NOTES" Foreground="{StaticResource MutedBrush}" FontSize="10" FontWeight="Bold"/>
+                <TextBlock x:Name="NotesPreview" TextWrapping="Wrap" Margin="0,8,0,0" MinHeight="110"/>
+            </StackPanel>
+        </Border>
+        <TextBlock Text="QUICK LINKS" Foreground="{StaticResource MutedBrush}" FontSize="10" FontWeight="Bold" Margin="0,18,0,8"/>
+        <Button Content="Runner loadouts" HorizontalContentAlignment="Left" Margin="0,0,0,7" Click="Planned_Click"/>
+        <Button Content="Contracts &amp; objectives" HorizontalContentAlignment="Left" Margin="0,0,0,7" Click="Planned_Click"/>
+        <Button Content="Maps &amp; item reference" HorizontalContentAlignment="Left" Click="Planned_Click"/>
+        <TextBlock Text="Standalone window · No game injection" Foreground="{StaticResource MutedBrush}" FontSize="10" Margin="0,18,0,0"/>
+    </StackPanel>
+</Window>
