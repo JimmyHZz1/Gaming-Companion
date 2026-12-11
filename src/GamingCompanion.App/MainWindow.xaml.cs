@@ -39,4 +39,10 @@ public partial class MainWindow : Window
             MessageBox.Show($"{feature} is planned for the next development step.", "Gaming Companion",
                 MessageBoxButton.OK, MessageBoxImage.Information);
     }
+    private void RunnerLoadout_Click(object sender, RoutedEventArgs e)
+    {
+        var manager = new RunnerLoadoutWindow { Owner = this };
+        manager.ShowDialog();
+    }
+
 }
