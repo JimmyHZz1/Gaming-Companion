@@ -145,7 +145,7 @@ public partial class RunnerLoadoutWindow : Window
     private void Delete_Click(object sender, RoutedEventArgs e)
     {
         if (LoadoutList.SelectedItem is not RunnerLoadout selected) return;
-        var answer = MessageBox.Show($"Delete “{selected.Name}”?", "Delete loadout",
+        var answer = System.Windows.MessageBox.Show($"Delete “{selected.Name}”?", "Delete loadout",
             MessageBoxButton.YesNo, MessageBoxImage.Warning);
         if (answer != MessageBoxResult.Yes) return;
 
