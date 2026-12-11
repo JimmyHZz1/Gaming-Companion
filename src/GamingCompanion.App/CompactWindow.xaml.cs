@@ -7,6 +7,7 @@ public partial class CompactWindow : Window
     public CompactWindow(string notes)
     {
         InitializeComponent();
+        WindowPlacement.Track(this, "compact");
         NotesPreview.Text = string.IsNullOrWhiteSpace(notes) ? "No session notes yet." : notes;
     }
 
