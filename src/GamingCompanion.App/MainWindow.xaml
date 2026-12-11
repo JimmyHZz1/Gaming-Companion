@@ -13,7 +13,7 @@
         </Grid.RowDefinitions>
         <DockPanel Grid.Row="0" Margin="0,0,0,24">
             <StackPanel DockPanel.Dock="Left">
-                <TextBlock Text="GAMING COMPANION" FontSize="12" FontWeight="Bold" Foreground="{StaticResource AccentBrush}" CharacterSpacing="180"/>
+                <TextBlock Text="GAMING COMPANION" FontSize="12" FontWeight="Bold" Foreground="{StaticResource AccentBrush}"/>
                 <TextBlock Text="MARATHON" FontSize="30" FontWeight="ExtraBold" Margin="0,5,0,0"/>
             </StackPanel>
             <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
