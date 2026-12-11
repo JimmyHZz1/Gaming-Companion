@@ -37,7 +37,7 @@ public partial class MainWindow : Window
     private void Feature_Click(object sender, RoutedEventArgs e)
     {
         if (sender is System.Windows.Controls.Button button && button.Tag is string feature)
-            MessageBox.Show($"{feature} is planned for the next development step.", "Gaming Companion",
+            System.Windows.MessageBox.Show($"{feature} is planned for the next development step.", "Gaming Companion",
                 MessageBoxButton.OK, MessageBoxImage.Information);
     }
     private void RunnerLoadout_Click(object sender, RoutedEventArgs e)
