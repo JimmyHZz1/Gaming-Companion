@@ -27,6 +27,12 @@ public partial class MainWindow : Window
         SaveStatus.Text = $"Saved locally · {DateTime.Now:t}";
     }
 
+    private void Companions_Click(object sender, RoutedEventArgs e)
+    {
+        var directory = new CompanionDirectoryWindow { Owner = this };
+        directory.ShowDialog();
+    }
+
     private void CompactView_Click(object sender, RoutedEventArgs e)
     {
         var compact = new CompactWindow(NotesBox.Text) { Owner = this };

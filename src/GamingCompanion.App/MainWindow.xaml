@@ -20,6 +20,7 @@
                 <Border Background="#252D3B" CornerRadius="5" Padding="12,7" Margin="0,0,10,0">
                     <TextBlock Text="STANDALONE MODE" FontSize="10" FontWeight="Bold" Foreground="{StaticResource MutedBrush}"/>
                 </Border>
+                <Button Content="Companion" Margin="0,0,8,0" Click="Companions_Click"/>
                 <Button Content="Compact view" Click="CompactView_Click"/>
             </StackPanel>
         </DockPanel>
